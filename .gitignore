@@ -1,0 +1,7 @@
+*.pt
+*.pth
+*.zip
+vosk-model*/
+yolo_dataset/
+STAGE1_COMPLETE_PACKAGE/
+__pycache__/

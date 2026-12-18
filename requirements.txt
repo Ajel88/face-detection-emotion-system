@@ -1,0 +1,16 @@
+streamlit
+streamlit-webrtc
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+ultralytics
+deepface
+mtcnn
+tensorflow
+scikit-image
+requests
+SpeechRecognition
+av
